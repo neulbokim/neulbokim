@@ -4,7 +4,7 @@
 <div align= "center">
     <h2 align="center">📧 Email 📧</h2>
 <p align="center">
-  <Strong> <a href="mailto:hyeonseokim.e@gmail.com">hyeonseokim.e@gmail.com</a> </Strong>
+  <Strong> <a href="mailto:neulbomail@gmail.com">neulbomail@gmail.com</a> </Strong>
 </p><br>
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> ✨ Tech Stack ✨ </h2>
